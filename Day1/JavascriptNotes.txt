@@ -1,0 +1,14 @@
+Type Conversion:
+
+String Conversion :String(1)
+Numberic Conversion : Number("123")
+Boolean conversion : Boolean(1) //true  Boolean(0)// false // Anything empty is false remaining true 
+
+
+Exponentiation:
+2**2 = 4
+2**3 = 8
+2**4 = 16
+
+4**1/2 = 2
+27**1/3 = 3
