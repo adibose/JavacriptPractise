@@ -1,3 +1,6 @@
+console.log(calc(5,8,"-"))
+
+
 function calc(a,b,operation) {
 
     switch (operation) {
@@ -18,7 +21,6 @@ function calc(a,b,operation) {
 }
     
 
-console.log(calc(5,8,"-"))
 
 
 

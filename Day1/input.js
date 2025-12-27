@@ -5,7 +5,7 @@ const rl = readline.createInterface({
   output: process.stdout
 });
 
-rl.question('How old are you? ', (age) => {
-  console.log(`You are ${age} years old!`);
+rl.question('What is your name? ', (name) => {
+  console.log(`Hello, ${name}!`);
   rl.close();
 });
